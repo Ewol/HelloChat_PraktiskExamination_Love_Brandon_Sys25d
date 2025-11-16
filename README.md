@@ -19,9 +19,9 @@ Har en hjälpmeny som visar vilka olika kommandon man kan göra samt vad de gör
 - /help = Visar hjälpmenyn
 - /quit = Avslutar programmet
 - /clear = Rensar konsollen
-- /history <antal> = Visar X antal meddelande historik
-- /dm <user> <text> = Skickar ett direktmeddelande till användare med text
-- /join <rum> = Byter vilket rum man är i
+- /history "antal" = Visar X antal meddelande historik
+- /dm "user" "text" = Skickar ett direktmeddelande till användare med text
+- /join "rum" = Byter vilket rum man är i
 - /rooms = Visar tillgängliga rum att gå med i
 - /who = Visar vilka användare som är i rummet
 
